@@ -1,6 +1,9 @@
 import os
 
-ENTRY = "Day 9, Marcus: Sahara, then monsoon, then two inches left. I quit — the spider has the windowsill and your pillow."
+ENTRY = (
+    "Day 9, Marcus: Sahara, then monsoon, then two inches left. "
+    "I quit — the spider has the windowsill and your pillow."
+)
 
 # One line only: the plant resigns straight to Marcus, pillow sting last.
 assert "\n" not in ENTRY
